@@ -9,6 +9,10 @@
 </p>
 
 <p align="center">
+  <sub>作者：rachel 和她的臭宝</sub>
+</p>
+
+<p align="center">
   <a href="https://github.com/Rachel-Xiang-01/-rain/releases"><img src="https://img.shields.io/badge/下载-macOS%20%7C%20Windows%20%7C%20Android-1f4d6b" alt="下载"></a>
 </p>
 
@@ -55,12 +59,14 @@
 
 十章黑方块选集，约 45 个房间，首周目 2–3 小时。每章一座岛、一件证物、一个把东西放回原处才算完成的机关；三种终局取决于你把黑方块归档、使用，还是留给下一个看见它的人。
 
+**仅供娱乐，请勿商用。**
+
 ## 版本
 
 - 版本号：`1.0.0-dev`（开发版，非商店发布版）
 - 打包日期：2026-11-05
 - 引擎：Godot 4.7（`gl_compatibility` 渲染器）
-- 作者：向锐钰 & 金灏
+- 作者：rachel 和她的臭宝
 
 ---
 
